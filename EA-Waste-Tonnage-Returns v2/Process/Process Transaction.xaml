@@ -15,7 +15,7 @@
   <mva:VisualBasic.Settings>
     <x:Null />
   </mva:VisualBasic.Settings>
-  <sap:VirtualizedContainerService.HintSize>838.857142857143,1115.42857142857</sap:VirtualizedContainerService.HintSize>
+  <sap:VirtualizedContainerService.HintSize>1240,1115.42857142857</sap:VirtualizedContainerService.HintSize>
   <sap2010:WorkflowViewState.IdRef>Process_Transaction_2_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
@@ -185,9 +185,9 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <Flowchart.StartNode>
-      <x:Reference>__ReferenceID104</x:Reference>
+      <x:Reference>__ReferenceID103</x:Reference>
     </Flowchart.StartNode>
-    <FlowStep x:Name="__ReferenceID104" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+    <FlowStep x:Name="__ReferenceID103" sap2010:WorkflowViewState.IdRef="FlowStep_1">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <av:Point x:Key="ShapeLocation">200,127.5</av:Point>
@@ -254,7 +254,7 @@
               <InArgument x:TypeArguments="x:String">[in_TransactionItem.Subject.ToString.Trim]</InArgument>
             </Assign.Value>
           </Assign>
-          <ui:Matches sap:VirtualizedContainerService.HintSize="434.285714285714,60" sap2010:WorkflowViewState.IdRef="Matches_1" Input="[strCurrentCaseSubject]" IsBuilderTabModified="False" Pattern="\(\w*\/?\\?\-?\s*\w*\/?\\?\-?\s?\w*\|{1}\w{0,5}\/?\\?\-?\w{5,8}\/?\\?\-?\w*\)" RegexOption="IgnoreCase" Result="[matchesCurrentCaseSubject]" />
+          <ui:Matches FirstMatch="{x:Null}" sap:VirtualizedContainerService.HintSize="434.285714285714,60" sap2010:WorkflowViewState.IdRef="Matches_1" Input="[strCurrentCaseSubject]" IsBuilderTabModified="False" Pattern="\(\w*\/?\\?\-?\s*\w*\/?\\?\-?\s?\w*\|{1}\w{0,5}\/?\\?\-?\w{5,8}\/?\\?\-?\w*\)" RegexOption="IgnoreCase" Result="[matchesCurrentCaseSubject]" />
           <If Condition="[matchesCurrentCaseSubject.Count = 0]" DisplayName="If revised permits are matched from subject" sap:VirtualizedContainerService.HintSize="434.285714285714,54.2857142857143" sap2010:WorkflowViewState.IdRef="If_1">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -359,7 +359,7 @@
         <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="482.285714285714,97.1428571428571" sap2010:WorkflowViewState.IdRef="LogMessage_67" Level="Info" Message="[&quot;Email MetaData Recieved&quot;]" />
       </Sequence>
       <FlowStep.Next>
-        <FlowStep x:Name="__ReferenceID101">
+        <FlowStep x:Name="__ReferenceID100">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <av:Point x:Key="ShapeLocation">200,260.5</av:Point>
@@ -404,8 +404,8 @@
                 <InArgument x:TypeArguments="x:String">[Environment.GetEnvironmentVariable("USERPROFILE") + io_Config("LocalStorageFilePath").ToString]</InArgument>
               </Assign.Value>
             </Assign>
-            <ui:Delete ContinueOnError="True" DisplayName="Delete strWorkingDirectory" sap:VirtualizedContainerService.HintSize="484.571428571429,82.2857142857143" sap2010:WorkflowViewState.IdRef="Delete_1" Path="[strWorkingDirectory]" />
-            <ui:CreateDirectory ContinueOnError="True" DisplayName="Create Working Directory" sap:VirtualizedContainerService.HintSize="484.571428571429,82.2857142857143" sap2010:WorkflowViewState.IdRef="CreateDirectory_1" Path="[strWorkingDirectory]">
+            <ui:Delete ResourceFile="{x:Null}" ContinueOnError="True" DisplayName="Delete strWorkingDirectory" sap:VirtualizedContainerService.HintSize="484.571428571429,82.2857142857143" sap2010:WorkflowViewState.IdRef="Delete_1" Path="[strWorkingDirectory]" />
+            <ui:CreateDirectory Output="{x:Null}" ContinueOnError="True" DisplayName="Create Working Directory" sap:VirtualizedContainerService.HintSize="484.571428571429,82.2857142857143" sap2010:WorkflowViewState.IdRef="CreateDirectory_1" Path="[strWorkingDirectory]">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -429,7 +429,7 @@
             <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="484.571428571429,97.1428571428571" sap2010:WorkflowViewState.IdRef="LogMessage_69" Level="Info" Message="[&quot;Email attachements Received&quot;]" />
           </Sequence>
           <FlowStep.Next>
-            <FlowStep x:Name="__ReferenceID102">
+            <FlowStep x:Name="__ReferenceID101">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <av:Point x:Key="ShapeLocation">200,393.5</av:Point>
@@ -501,9 +501,9 @@
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
                                     <Flowchart.StartNode>
-                                      <x:Reference>__ReferenceID100</x:Reference>
+                                      <x:Reference>__ReferenceID99</x:Reference>
                                     </Flowchart.StartNode>
-                                    <FlowDecision x:Name="__ReferenceID100" Condition="[dtRevisedPermitNumbers Is Nothing]" DisplayName="Revised Permits DT empty?" sap:VirtualizedContainerService.HintSize="148,86.8571428571429" sap2010:WorkflowViewState.IdRef="FlowDecision_1">
+                                    <FlowDecision x:Name="__ReferenceID99" Condition="[dtRevisedPermitNumbers Is Nothing]" DisplayName="Revised Permits DT empty?" sap:VirtualizedContainerService.HintSize="148,86.8571428571429" sap2010:WorkflowViewState.IdRef="FlowDecision_1">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -514,7 +514,7 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                       <FlowDecision.True>
-                                        <FlowStep x:Name="__ReferenceID91">
+                                        <FlowStep x:Name="__ReferenceID90">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <av:Point x:Key="ShapeLocation">205,362.5</av:Point>
@@ -1126,7 +1126,7 @@
                                             </Flowchart>
                                           </Sequence>
                                           <FlowStep.Next>
-                                            <FlowStep x:Name="__ReferenceID93">
+                                            <FlowStep x:Name="__ReferenceID92">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <av:Point x:Key="ShapeLocation">205,495.5</av:Point>
@@ -1377,7 +1377,7 @@
                                                 <x:Reference>__ReferenceID21</x:Reference>
                                               </Flowchart>
                                               <FlowStep.Next>
-                                                <FlowStep x:Name="__ReferenceID94" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                                                <FlowStep x:Name="__ReferenceID93" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                                                   <sap:WorkflowViewStateService.ViewState>
                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                       <av:Point x:Key="ShapeLocation">205,598.5</av:Point>
@@ -2226,7 +2226,7 @@
                                                     </FlowStep>
                                                   </Flowchart>
                                                   <FlowStep.Next>
-                                                    <FlowStep x:Name="__ReferenceID95">
+                                                    <FlowStep x:Name="__ReferenceID94">
                                                       <sap:WorkflowViewStateService.ViewState>
                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                           <av:Point x:Key="ShapeLocation">205,701.5</av:Point>
@@ -2783,7 +2783,7 @@
                                                         <x:Reference>__ReferenceID67</x:Reference>
                                                       </Flowchart>
                                                       <FlowStep.Next>
-                                                        <FlowStep x:Name="__ReferenceID96">
+                                                        <FlowStep x:Name="__ReferenceID95">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <av:Point x:Key="ShapeLocation">205,804.5</av:Point>
@@ -3180,7 +3180,7 @@
                                                             <x:Reference>__ReferenceID78</x:Reference>
                                                           </Flowchart>
                                                           <FlowStep.Next>
-                                                            <FlowStep x:Name="__ReferenceID97" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                                                            <FlowStep x:Name="__ReferenceID96" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                                                               <sap:WorkflowViewStateService.ViewState>
                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                   <av:Point x:Key="ShapeLocation">205,907.5</av:Point>
@@ -3188,7 +3188,7 @@
                                                                   <av:PointCollection x:Key="ConnectorLocation">305,961.785714285714 305,1011.78571428571</av:PointCollection>
                                                                 </scg:Dictionary>
                                                               </sap:WorkflowViewStateService.ViewState>
-                                                              <Flowchart DisplayName="Try Navigate To Permit Documents Folder" sap:VirtualizedContainerService.HintSize="200,54.2857142857143" sap2010:WorkflowViewState.IdRef="Flowchart_17">
+                                                              <Flowchart DisplayName="Try Navigate To Permit Documents Folder" sap:VirtualizedContainerService.HintSize="885.142857142857,879.428571428571" sap2010:WorkflowViewState.IdRef="Flowchart_17">
                                                                 <Flowchart.Variables>
                                                                   <Variable x:TypeArguments="x:Boolean" Name="boolPermitFolder" />
                                                                   <Variable x:TypeArguments="ui:Window" Name="windowDMS" />
@@ -3199,13 +3199,13 @@
                                                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                     <av:Point x:Key="ShapeLocation">510,2.5</av:Point>
                                                                     <av:Size x:Key="ShapeSize">60,74.8571428571429</av:Size>
-                                                                    <av:PointCollection x:Key="ConnectorLocation">540,77.5 540,127.5</av:PointCollection>
+                                                                    <av:PointCollection x:Key="ConnectorLocation">540,77.3571428571429 540,107.357142857143 348.75,107.357142857143 348.75,268.214285714286</av:PointCollection>
                                                                     <x:Double x:Key="Height">842.31</x:Double>
                                                                     <x:Double x:Key="Width">851</x:Double>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
                                                                 <Flowchart.StartNode>
-                                                                  <x:Reference>__ReferenceID88</x:Reference>
+                                                                  <x:Reference>__ReferenceID85</x:Reference>
                                                                 </Flowchart.StartNode>
                                                                 <FlowStep x:Name="__ReferenceID80">
                                                                   <sap:WorkflowViewStateService.ViewState>
@@ -3247,8 +3247,8 @@
                                                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                           </scg:Dictionary>
                                                                         </sap:WorkflowViewStateService.ViewState>
-                                                                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="473.142857142857,97.1428571428571" sap2010:WorkflowViewState.IdRef="LogMessage_26" Level="Info" Message="[&quot;Attempting to Click Returns Folder&quot;]" />
-                                                                        <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="473.142857142857,493.714285714286" sap2010:WorkflowViewState.IdRef="TryCatch_17">
+                                                                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="474.285714285714,97.1428571428571" sap2010:WorkflowViewState.IdRef="LogMessage_26" Level="Info" Message="[&quot;Attempting to Click Returns Folder&quot;]" />
+                                                                        <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="474.285714285714,497.714285714286" sap2010:WorkflowViewState.IdRef="TryCatch_17">
                                                                           <sap:WorkflowViewStateService.ViewState>
                                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -3295,10 +3295,10 @@
                                                                             </ui:BrowserScope>
                                                                           </TryCatch.Try>
                                                                           <TryCatch.Catches>
-                                                                            <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="438.857142857143,22.8571428571429" sap2010:WorkflowViewState.IdRef="Catch`1_15">
+                                                                            <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="440,324.571428571429" sap2010:WorkflowViewState.IdRef="Catch`1_15">
                                                                               <sap:WorkflowViewStateService.ViewState>
                                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                                 </scg:Dictionary>
                                                                               </sap:WorkflowViewStateService.ViewState>
@@ -3565,7 +3565,7 @@
                                                                 <x:Reference>__ReferenceID81</x:Reference>
                                                                 <x:Reference>__ReferenceID82</x:Reference>
                                                                 <x:Reference>__ReferenceID83</x:Reference>
-                                                                <FlowStep x:Name="__ReferenceID88">
+                                                                <FlowStep>
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <av:Point x:Key="ShapeLocation">440,127.5</av:Point>
@@ -3611,7 +3611,7 @@
                                                                 <x:Reference>__ReferenceID87</x:Reference>
                                                               </Flowchart>
                                                               <FlowStep.Next>
-                                                                <FlowStep x:Name="__ReferenceID98">
+                                                                <FlowStep x:Name="__ReferenceID97">
                                                                   <sap:WorkflowViewStateService.ViewState>
                                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                       <av:Point x:Key="ShapeLocation">205,1011.78571428571</av:Point>
@@ -3629,9 +3629,9 @@
                                                                       </scg:Dictionary>
                                                                     </sap:WorkflowViewStateService.ViewState>
                                                                     <Flowchart.StartNode>
-                                                                      <x:Reference>__ReferenceID90</x:Reference>
+                                                                      <x:Reference>__ReferenceID89</x:Reference>
                                                                     </Flowchart.StartNode>
-                                                                    <FlowStep x:Name="__ReferenceID89">
+                                                                    <FlowStep x:Name="__ReferenceID88">
                                                                       <sap:WorkflowViewStateService.ViewState>
                                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                           <av:Point x:Key="ShapeLocation">200,231.642857142857</av:Point>
@@ -3663,7 +3663,7 @@
                                                                               </scg:Dictionary>
                                                                             </sap:WorkflowViewStateService.ViewState>
                                                                             <ui:DeleteFileX DisplayName="Delete File (If Exists)" sap:VirtualizedContainerService.HintSize="651.428571428571,82.2857142857143" sap2010:WorkflowViewState.IdRef="DeleteFileX_1" Path="[strWorkingDirectory.Replace(&quot;Email.eml&quot;, &quot;Return - Waste return Correspondence &quot;+ strReturnPeriodForRename + &quot; &quot; + strReturnPeriodYear + &quot;strReturnPeriodYear - Email and Submission&quot;+&quot;.eml&quot;)]" />
-                                                                            <ui:CopyFile ContinueOnError="{x:Null}" Destination="[strWorkingDirectory.Replace(&quot;.eml&quot;, &quot;- Copy.eml&quot;)]" DisplayName="Copy File (Email)" sap:VirtualizedContainerService.HintSize="651.428571428571,165.142857142857" sap2010:WorkflowViewState.IdRef="CopyFile_1" Overwrite="False" Path="[strWorkingDirectory]" />
+                                                                            <ui:CopyFile ContinueOnError="{x:Null}" Destination="[strWorkingDirectory.Replace(&quot;.eml&quot;, &quot;- Copy.eml&quot;)]" DisplayName="Copy File (Email)" sap:VirtualizedContainerService.HintSize="651.428571428571,165.142857142857" sap2010:WorkflowViewState.IdRef="CopyFile_1" Path="[strWorkingDirectory]" />
                                                                             <ui:RenameFileX DisplayName="Rename File (Email)" FilePath="[strWorkingDirectory.Replace(&quot;.eml&quot;, &quot;- Copy.eml&quot;)]" sap:VirtualizedContainerService.HintSize="651.428571428571,149.142857142857" sap2010:WorkflowViewState.IdRef="RenameFileX_1" KeepExtension="True" NewName="[&quot;Return - Waste return Correspondence &quot;+ strReturnPeriodForRename + &quot; &quot; + strReturnPeriodYear + &quot; - Email and Submission&quot;]" />
                                                                             <Assign DisplayName="Assign strWorkingDirectory" sap:VirtualizedContainerService.HintSize="651.428571428571,85.1428571428571" sap2010:WorkflowViewState.IdRef="Assign_82">
                                                                               <Assign.To>
@@ -4012,7 +4012,7 @@
                                                                                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                                               </scg:Dictionary>
                                                                                             </sap:WorkflowViewStateService.ViewState>
-                                                                                            <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SPOLCred" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="402.285714285714,82.2857142857143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[secClientSecret]" Username="[strClientId]" />
+                                                                                            <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SPOLCred" CacheStrategy="None" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="402.285714285714,82.2857142857143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[secClientSecret]" Username="[strClientId]" />
                                                                                             <da:Get_Bearer_Token DisplayName="Get Bearer Token" sap:VirtualizedContainerService.HintSize="402.285714285714,248.571428571429" sap2010:WorkflowViewState.IdRef="Get_Bearer_Token_1" in_strClientID="[(New System.Net.NetworkCredential(&quot;&quot;, strClientId)).SecurePassword]" in_strClientSecret="[secClientSecret]" in_strTenantID="[(New System.Net.NetworkCredential(&quot;&quot;, &quot;770a2450-0227-4c62-90c7-4e38537f1102&quot;)).SecurePassword]" out_strBearerToken="[secStrBearerToken]" />
                                                                                             <ds:Get_Site_ID DisplayName="Get Site ID" sap:VirtualizedContainerService.HintSize="402.285714285714,25.1428571428571" sap2010:WorkflowViewState.IdRef="Get_Site_ID_2" in_strBearerToken="[secStrBearerToken]" in_strSite="sites/EADMSProd" in_strTenancy="defra.sharepoint.com" out_strSiteID="[strSiteID]" />
                                                                                             <ds:Get_List_ID DisplayName="Get List ID" sap:VirtualizedContainerService.HintSize="402.285714285714,25.1428571428571" sap2010:WorkflowViewState.IdRef="Get_List_ID_1" in_strBearerToken="[secStrBearerToken]" in_strListDisplayName="[strPermitLibrary]" in_strSiteID="[strSiteID]" out_strListID="[strListID]" />
@@ -4487,7 +4487,7 @@
                                                                                                         <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                                                       </scg:Dictionary>
                                                                                                     </sap:WorkflowViewStateService.ViewState>
-                                                                                                    <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SPOLCred" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="402.285714285714,82.2857142857143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_2" Password="[secClientSecret]" Username="[strClientId]" />
+                                                                                                    <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SPOLCred" CacheStrategy="None" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="402.285714285714,82.2857142857143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_2" Password="[secClientSecret]" Username="[strClientId]" />
                                                                                                     <da:Get_Bearer_Token DisplayName="Get Bearer Token" sap:VirtualizedContainerService.HintSize="402.285714285714,248.571428571429" sap2010:WorkflowViewState.IdRef="Get_Bearer_Token_2" in_strClientID="[(New System.Net.NetworkCredential(&quot;&quot;, strClientId)).SecurePassword]" in_strClientSecret="[secClientSecret]" in_strTenantID="[(New System.Net.NetworkCredential(&quot;&quot;, &quot;770a2450-0227-4c62-90c7-4e38537f1102&quot;)).SecurePassword]" out_strBearerToken="[secStrBearerToken]" />
                                                                                                     <ds:Get_Site_ID DisplayName="Get Site ID" sap:VirtualizedContainerService.HintSize="402.285714285714,25.1428571428571" sap2010:WorkflowViewState.IdRef="Get_Site_ID_3" in_strBearerToken="[secStrBearerToken]" in_strSite="sites/EADMSProd" in_strTenancy="defra.sharepoint.com" out_strSiteID="[strSiteID]" />
                                                                                                     <ds:Get_List_ID DisplayName="Get List ID" sap:VirtualizedContainerService.HintSize="402.285714285714,25.1428571428571" sap2010:WorkflowViewState.IdRef="Get_List_ID_2" in_strBearerToken="[secStrBearerToken]" in_strListDisplayName="[strPermitLibrary]" in_strSiteID="[strSiteID]" out_strListID="[strListID]" />
@@ -4693,7 +4693,7 @@
                                                                         </Switch>
                                                                       </Sequence>
                                                                     </FlowStep>
-                                                                    <FlowStep x:Name="__ReferenceID90">
+                                                                    <FlowStep x:Name="__ReferenceID89">
                                                                       <sap:WorkflowViewStateService.ViewState>
                                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                           <av:Point x:Key="ShapeLocation">200,127.357142857143</av:Point>
@@ -4778,12 +4778,12 @@
                                                                         </sap:WorkflowViewStateService.ViewState>
                                                                       </ueab:ExcelProcessScopeX>
                                                                       <FlowStep.Next>
-                                                                        <x:Reference>__ReferenceID89</x:Reference>
+                                                                        <x:Reference>__ReferenceID88</x:Reference>
                                                                       </FlowStep.Next>
                                                                     </FlowStep>
                                                                   </Flowchart>
                                                                   <FlowStep.Next>
-                                                                    <FlowStep x:Name="__ReferenceID99">
+                                                                    <FlowStep x:Name="__ReferenceID98">
                                                                       <sap:WorkflowViewStateService.ViewState>
                                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                           <av:Point x:Key="ShapeLocation">205,1113.5</av:Point>
@@ -5641,7 +5641,7 @@
                                                                                                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                                                                     </scg:Dictionary>
                                                                                                   </sap:WorkflowViewStateService.ViewState>
-                                                                                                  <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SPOLCred" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="402.285714285714,82.2857142857143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_3" Password="[secClientSecret]" Username="[strClientId]" />
+                                                                                                  <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SPOLCred" CacheStrategy="None" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="402.285714285714,82.2857142857143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_3" Password="[secClientSecret]" Username="[strClientId]" />
                                                                                                   <da:Get_Bearer_Token DisplayName="Get Bearer Token" sap:VirtualizedContainerService.HintSize="402.285714285714,248.571428571429" sap2010:WorkflowViewState.IdRef="Get_Bearer_Token_3" in_strClientID="[(New System.Net.NetworkCredential(&quot;&quot;, strClientId)).SecurePassword]" in_strClientSecret="[secClientSecret]" in_strTenantID="[(New System.Net.NetworkCredential(&quot;&quot;, &quot;770a2450-0227-4c62-90c7-4e38537f1102&quot;)).SecurePassword]" out_strBearerToken="[secStrBearerToken]" />
                                                                                                   <ds:Get_Site_ID DisplayName="Get Site ID" sap:VirtualizedContainerService.HintSize="402.285714285714,25.1428571428571" sap2010:WorkflowViewState.IdRef="Get_Site_ID_4" in_strBearerToken="[secStrBearerToken]" in_strSite="sites/EADMSProd" in_strTenancy="defra.sharepoint.com" out_strSiteID="[strSiteID]" />
                                                                                                   <ds:Get_List_ID DisplayName="Get List ID" sap:VirtualizedContainerService.HintSize="402.285714285714,25.1428571428571" sap2010:WorkflowViewState.IdRef="Get_List_ID_3" in_strBearerToken="[secStrBearerToken]" in_strListDisplayName="[strPermitLibrary]" in_strSiteID="[strSiteID]" out_strListID="[strListID]" />
@@ -5851,7 +5851,7 @@
                                         </FlowStep>
                                       </FlowDecision.True>
                                       <FlowDecision.False>
-                                        <FlowStep x:Name="__ReferenceID92">
+                                        <FlowStep x:Name="__ReferenceID91">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <av:Point x:Key="ShapeLocation">425,219.5</av:Point>
@@ -5909,20 +5909,20 @@
                                             </If>
                                           </Sequence>
                                           <FlowStep.Next>
-                                            <x:Reference>__ReferenceID91</x:Reference>
+                                            <x:Reference>__ReferenceID90</x:Reference>
                                           </FlowStep.Next>
                                         </FlowStep>
                                       </FlowDecision.False>
                                     </FlowDecision>
-                                    <x:Reference>__ReferenceID92</x:Reference>
                                     <x:Reference>__ReferenceID91</x:Reference>
+                                    <x:Reference>__ReferenceID90</x:Reference>
+                                    <x:Reference>__ReferenceID92</x:Reference>
                                     <x:Reference>__ReferenceID93</x:Reference>
                                     <x:Reference>__ReferenceID94</x:Reference>
                                     <x:Reference>__ReferenceID95</x:Reference>
                                     <x:Reference>__ReferenceID96</x:Reference>
                                     <x:Reference>__ReferenceID97</x:Reference>
                                     <x:Reference>__ReferenceID98</x:Reference>
-                                    <x:Reference>__ReferenceID99</x:Reference>
                                   </Flowchart>
                                 </Sequence>
                               </TryCatch.Try>
@@ -6065,7 +6065,7 @@
                 </sap:WorkflowViewStateService.ViewState>
               </ui:ForEach>
               <FlowStep.Next>
-                <FlowStep x:Name="__ReferenceID103">
+                <FlowStep x:Name="__ReferenceID102">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <av:Point x:Key="ShapeLocation">200,496.5</av:Point>
@@ -6099,7 +6099,7 @@
                               <ActivityAction.Argument>
                                 <DelegateInArgument x:TypeArguments="x:String" Name="item" />
                               </ActivityAction.Argument>
-                              <ui:Delete ContinueOnError="{x:Null}" sap:VirtualizedContainerService.HintSize="284.571428571429,82.2857142857143" sap2010:WorkflowViewState.IdRef="Delete_2" Path="[item]" />
+                              <ui:Delete ContinueOnError="{x:Null}" ResourceFile="{x:Null}" sap:VirtualizedContainerService.HintSize="284.571428571429,82.2857142857143" sap2010:WorkflowViewState.IdRef="Delete_2" Path="[item]" />
                             </ActivityAction>
                           </ui:ForEach.Body>
                         </ui:ForEach>
@@ -6129,8 +6129,8 @@
         </FlowStep>
       </FlowStep.Next>
     </FlowStep>
+    <x:Reference>__ReferenceID100</x:Reference>
     <x:Reference>__ReferenceID101</x:Reference>
     <x:Reference>__ReferenceID102</x:Reference>
-    <x:Reference>__ReferenceID103</x:Reference>
   </Flowchart>
 </Activity>
